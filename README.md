@@ -10,27 +10,30 @@ Switch FiveM modpacks with one click, cleanly. The modpack that is in your game 
 
 ## What it does
 
-- **One modpack at a time.** Pick a modpack, click *Switch*. The old one is removed file by file, then the new one is copied to the right places: the GTA V folder, `FiveM.app\mods` and `FiveM.app\plugins`.
-- **Your game stays safe.** Original game files a modpack replaces are backed up first. *Restore vanilla* puts everything back.
-- **Add-ons** (roads, trees, …) that work with any modpack can be switched on and off on their own.
-- **Export mode** for photo and video work, on top of any modpack.
-- **Settings you change in game** (ReShade, ENB) can be saved back into the modpack.
+- **One modpack at a time.** Pick a modpack and click *Play*: the old one is removed file by file, the new one is copied to the right places (the GTA V folder and FiveM's `mods`, `plugins` and `citizen`), then FiveM starts. *Switch only* does the same without starting FiveM.
+- **Your game stays safe.** Original game files a modpack replaces are backed up first. *Remove all mods* puts everything back.
+- **Adding a modpack is easy.** Drag its folder or `.zip` onto the app, or click *New*: a box for every part (mods, plugins, gtav, citizen, add-ons, optional mods, graphics settings) shows where each file goes, and warns when something looks misplaced.
+- **Citizen packs done right.** When a modpack ships a whole copy of FiveM's citizen folder, only the files that are the mod are used, so FiveM's newer files are never replaced by old ones.
+- **Optional mods** (roads, trees, weather …) go with any modpack. **Add-ons** that came with a modpack only go with that modpack and are switched on its page.
+- **Graphics per modpack**: the modpack's own settings, a lighter version, or your own presets; your screen size and monitor always stay as they are.
+- **Photo / Video mode** for Rockstar Editor work, on top of any modpack.
+- **Clips page**: your Rockstar Editor clips, rendered videos and ReShade screenshots, with pictures; delete them to the Recycle Bin.
+- **Health check, game build per modpack, search, favorites,** English and Indonesian.
 - If a switch is interrupted, click it again and it continues where it stopped.
 
 ## Getting started
 
 1. Download `ART-GraphicSwitcher.exe` from [Releases](https://github.com/impins/ARTGraphicSwitcher/releases/latest) and open it. Nothing else needs to be installed. If Windows SmartScreen warns you, click *More info → Run anyway*.
-2. Agree to the license, then let the app find your GTA V and FiveM folders.
-3. Create a modpack library (the app makes the folders for you) and click **+ New** to add a modpack.
-4. Copy the modpack's files into its `gtav`, `mods` and `plugins` folders, then click *Switch*.
+2. Agree to the license. A short setup finds your GTA V and FiveM folders and makes your modpack library.
+3. Drag a modpack folder or `.zip` onto the app (or click *New*), check where the files go, and add it.
+4. Click *Play*.
 
-The *Guide* button in the app explains everything in five short points.
-
+To update, download the new `ART-GraphicSwitcher.exe` and open it: it checks the file against the SHA256 published here, then replaces the installed version.
 **The app does not include any modpacks.** You bring your own. Make sure the mods you use are allowed on the servers you play on.
 
 ## Privacy
 
-The app collects and sends nothing about you. Its only internet use is checking this page for a new version, at most once a day, and you can switch that off in Settings.
+The app collects and sends nothing about you. It only reads this page: to look for a new version (at most once a day, can be switched off in Settings), and, when you open a new version to install it, to compare the file with the SHA256 published for it.
 
 ## License
 
@@ -48,27 +51,30 @@ Ganti modpack FiveM dengan satu klik, dengan bersih. Modpack yang sedang terpasa
 
 ## Fitur
 
-- **Satu modpack dalam satu waktu.** Pilih modpack, klik *Switch*. Modpack lama dihapus file demi file, lalu yang baru disalin ke tempat yang benar: folder GTA V, `FiveM.app\mods`, dan `FiveM.app\plugins`.
-- **Game kamu aman.** File asli game yang diganti modpack dicadangkan dulu. *Restore vanilla* mengembalikan semuanya.
-- **Add-on** (jalan, pohon, dll.) yang cocok untuk semua modpack bisa dinyalakan dan dimatikan sendiri.
-- **Export mode** untuk foto dan video, di atas modpack apa pun.
-- **Setelan yang kamu ubah di dalam game** (ReShade, ENB) bisa disimpan kembali ke modpack.
+- **Satu modpack dalam satu waktu.** Pilih modpack lalu klik *Main*: modpack lama dihapus file demi file, yang baru disalin ke tempat yang benar (folder GTA V serta `mods`, `plugins`, dan `citizen` milik FiveM), lalu FiveM dibuka. *Ganti saja* melakukan hal yang sama tanpa membuka FiveM.
+- **Game kamu aman.** File asli game yang diganti modpack dicadangkan dulu. *Lepas semua mod* mengembalikan semuanya.
+- **Menambah modpack itu mudah.** Seret folder atau `.zip`-nya ke app, atau klik *Baru*: ada kotak untuk setiap bagian (mods, plugins, gtav, citizen, add-on, mod opsional, setelan grafis) yang menunjukkan ke mana setiap file pergi, dan memberi peringatan kalau ada yang salah tempat.
+- **Citizen pack yang benar.** Kalau modpack membawa salinan utuh folder citizen FiveM, hanya file mod-nya yang dipakai, jadi file FiveM yang lebih baru tidak tertimpa yang lama.
+- **Mod opsional** (jalan, pohon, cuaca …) ikut modpack apa pun. **Add-on** yang datang bersama sebuah modpack hanya ikut modpack itu dan dinyalakan di halamannya.
+- **Grafis per modpack**: setelan bawaan modpack, versi yang lebih ringan, atau preset kamu sendiri; resolusi dan monitor kamu selalu tetap.
+- **Mode Foto / Video** untuk Rockstar Editor, di atas modpack apa pun.
+- **Halaman Klip**: klip dan video Rockstar Editor serta screenshot ReShade, lengkap dengan gambar; hapus ke Recycle Bin.
+- **Cek kesehatan, game build per modpack, pencarian, favorit,** bahasa Inggris dan Indonesia.
 - Kalau proses ganti modpack terputus, klik lagi dan prosesnya lanjut dari titik terakhir.
 
 ## Cara mulai
 
 1. Download `ART-GraphicSwitcher.exe` dari [Releases](https://github.com/impins/ARTGraphicSwitcher/releases/latest) lalu buka. Tidak perlu install apa pun lagi. Kalau muncul peringatan Windows SmartScreen, klik *More info → Run anyway*.
-2. Setujui lisensinya, lalu biarkan app mencari folder GTA V dan FiveM kamu.
-3. Buat library modpack (foldernya dibuatkan otomatis) lalu klik **+ New** untuk menambah modpack.
-4. Salin file modpack ke folder `gtav`, `mods`, dan `plugins` miliknya, lalu klik *Switch*.
+2. Setujui lisensinya. Setup singkat mencari folder GTA V dan FiveM kamu dan membuat library modpack.
+3. Seret folder atau `.zip` modpack ke app (atau klik *Baru*), cek ke mana file-nya pergi, lalu tambahkan.
+4. Klik *Main*.
 
-Tombol *Guide* di dalam app menjelaskan semuanya dalam lima poin singkat.
-
+Untuk update, download `ART-GraphicSwitcher.exe` yang baru lalu buka: app mencocokkan file-nya dengan SHA256 yang dipublikasikan di sini, lalu mengganti versi yang terpasang.
 **App ini tidak berisi modpack apa pun.** Modpack kamu siapkan sendiri. Pastikan mod yang kamu pakai diizinkan di server tempat kamu bermain.
 
 ## Privasi
 
-App ini tidak mengumpulkan dan tidak mengirim data apa pun tentang kamu. Satu-satunya pemakaian internet adalah mengecek versi baru di halaman ini, paling banyak sekali sehari, dan bisa dimatikan di Settings.
+App ini tidak mengumpulkan dan tidak mengirim data apa pun tentang kamu. App hanya membaca halaman ini: untuk mengecek versi baru (paling banyak sekali sehari, bisa dimatikan di Setelan), dan saat kamu membuka versi baru untuk dipasang, untuk mencocokkan file-nya dengan SHA256 yang dipublikasikan.
 
 ## Lisensi
 
